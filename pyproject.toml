@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astra-starlink-re"
+version = "1.0.0"
+description = "A.S.T.R.A. - SpaceX Starlink User Terminal Reverse-Engineering & Protocol Auditor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Mr. Girish Ramesh Kukreja", email = "kukrejaagirish@gmail.com"}
+]
+
+[project.scripts]
+astra = "astra.cli:main"
